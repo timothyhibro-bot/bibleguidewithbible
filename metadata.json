@@ -1,0 +1,6 @@
+{
+  "name": "BibleGuide AI",
+  "description": "A friendly AI Bible assistant that searches Scripture and gives thoughtful, biblical, spiritually encouraging answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
